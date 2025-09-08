@@ -14,3 +14,15 @@ nomeVar.cursor
 obs: Todo fim de programa precisa conter uma fim de bloco :
 conn.close()
 nomeVar.close()
+
+   _______
+   |hint: 
+   |2 - sempre ao fim de um comando sql usar o comando .execute(sqlCommand), para que a ação seja execultada no banco!
+   |3 - Se seu comando for realizar uma edição no Banco de Dados é necessário adicionar o comando conn.commit(), os camando que editam são o CUD, some o R que  não é necessário
+   |4 - para realizar um R é usado o .fetchall()
+   |5- sempre que for inserir oo valor de um dado no banco e ele for do tipo string lembre-se, caso o valor for armazenado em uma variavel, ex: nome = "ale", é nessaário no comando passar da seguinte forma,
+   "{nome}" 
+   a maneira acima demostra que mesmo que já tenha passado o tipo da var entre "" é necessária para a inserção no sql o camando estar entre "" também.
+   -----
+
+CRIAÇÂO DO CREATE
