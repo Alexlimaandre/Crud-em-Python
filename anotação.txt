@@ -1,0 +1,16 @@
+CRIANDO UM SISTEMA CRUD EM PYTHON
+
+Essencial :
+ - baixar mysql para criar o banco;
+ - baixar biblioteca para conexão do python com sql 
+    pip install mysql-coonnector-python
+ - importar no arquivo
+    import mysql.connector
+
+Para conectar com o banco precisamos do comando mysql.connector.connect(host="",user="",password="",database="")
+e usar um pacote cursor pra realizar as operações do CRUD ;
+nomeVar.cursor
+
+obs: Todo fim de programa precisa conter uma fim de bloco :
+conn.close()
+nomeVar.close()
